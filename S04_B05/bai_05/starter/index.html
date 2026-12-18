@@ -35,52 +35,38 @@
         <h2>Đăng ký và đặt mua</h2>
         <p>Điền thông tin tài khoản và đơn hàng, rồi bấm Đặt mua.</p>
         <form action="/dat-mua" method="post">
-          <div>
+          <p>
             <label for="ho-ten">Họ tên</label>
-            <input type="text" id="ho-ten" name="ho_ten" placeholder="Ví dụ: Lê Minh Thư">
-          </div>
-          <br>
-
-          <div>
+            <input type="text" id="ho-ten" name="ho_ten" placeholder="Ví dụ: Lê Minh Thư" required minlength="2">
+          </p>
+          <p>
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="ten@example.com">
-          </div>
-          <br>
-
-          <div>
+            <input type="email" id="email" name="email" placeholder="ten@example.com" required>
+          </p>
+          <p>
             <label for="mat-khau">Mật khẩu</label>
-            <input type="password" id="mat-khau" name="mat_khau">
-          </div>
-          <br>
-
-          <div>
+            <input type="password" id="mat-khau" name="mat_khau" required minlength="8">
+          </p>
+          <p>
             <label for="so-dien-thoai">Số điện thoại</label>
-            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" placeholder="0912345678">
-          </div>
-          <br>
-
-          <div>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" placeholder="0912345678" required pattern="0[0-9]{9}">
+          </p>
+          <p>
             <label for="so-luong">Số lượng</label>
-            <input type="number" id="so-luong" name="so_luong" min="1" max="10" value="1">
-          </div>
-          <br>
-
-          <div>
+            <input type="number" id="so-luong" name="so_luong" min="1" max="3" value="1" required>
+          </p>
+          <p>
             <label for="ngay-nhan">Ngày nhận hàng</label>
-            <input type="date" id="ngay-nhan" name="ngay_nhan">
-          </div>
-          <br>
-
-          <div>
+            <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+          </p>
+          <p>
             Phương thức thanh toán:
-            <input type="radio" id="tien-mat" name="thanh_toan" value="tien_mat">
+            <input type="radio" id="tien-mat" name="thanh_toan" value="tien_mat" required>
             <label for="tien-mat">Trả tiền mặt khi nhận hàng</label>
-            <input type="radio" id="chuyen-khoan" name="thanh_toan" value="chuyen_khoan">
+            <input type="radio" id="chuyen-khoan" name="thanh_toan" value="chuyen_khoan" required>
             <label for="chuyen-khoan">Chuyển khoản trước khi giao</label>
-          </div>
-          <br>
-
-          <div>
+          </p>
+          <p>
             Dịch vụ kèm theo:
             <input type="checkbox" id="theu-ten" name="dich_vu" value="theu_ten">
             <label for="theu-ten">Thêu tên lên ba lô (thêm 30.000 đồng)</label>
@@ -88,10 +74,8 @@
             <label for="goi-qua">Gói quà (thêm 10.000 đồng)</label>
             <input type="checkbox" id="ao-trum" name="dich_vu" value="ao_trum">
             <label for="ao-trum">Kèm áo mưa trùm ba lô (thêm 25.000 đồng)</label>
-          </div>
-          <br>
-
-          <div>
+          </p>
+          <p>
             <label for="tinh-thanh">Tỉnh thành</label>
             <select id="tinh-thanh" name="tinh_thanh">
               <option value="ha_noi">Hà Nội</option>
@@ -101,17 +85,15 @@
               <option value="ho_chi_minh">Thành phố Hồ Chí Minh</option>
               <option value="can_tho">Cần Thơ</option>
             </select>
-          </div>
-          <br>
-
-          <div>
+          </p>
+          <p>
             <label for="ghi-chu">Ghi chú giao hàng</label>
-            <textarea id="ghi-chu" name="ghi_chu" placeholder="Ví dụ: gọi trước khi giao 15 phút"></textarea>
-          </div>
-          <br>
-
-          <button type="submit">Đặt mua</button>
-          <button type="reset">Nhập lại</button>
+            <textarea id="ghi-chu" name="ghi_chu" placeholder="Ví dụ: gọi trước khi giao 15 phút" maxlength="200"></textarea>
+          </p>
+          <p>
+            <button type="submit">Đặt mua</button>
+            <button type="reset">Nhập lại</button>
+          </p>
         </form>
       </section>
     </main>
